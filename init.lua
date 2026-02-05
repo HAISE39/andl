@@ -1,0 +1,29 @@
+--名称
+appname="Injector v2"
+--版本号
+appver="2.0"
+--版本
+appcode="1"
+--SDK
+appsdk="21"
+--包名
+packagename="com.root.injecter"
+--调试模式
+debugmode=false
+--应用权限
+user_permission={
+  "ACCESS_NETWORK_STATE",
+  "ACCESS_WIFI_STATE",
+  "CHANGE_WIFI_STATE",
+  "INTERNET",
+  "READ_EXTERNAL_STORAGE",
+  "READ_PHONE_STATE",
+  "SYSTEM_ALERT_WINDOW",
+  "VIBRATE",
+  "WRITE_EXTERNAL_STORAGE",
+  "WRITE_SETTINGS",
+}
+--跳过编译
+skip_compilation={
+
+}

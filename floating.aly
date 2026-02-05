@@ -1,0 +1,165 @@
+{
+  LinearLayout;
+  layout_width="-1";
+  layout_height="-1";
+  background="transparent";
+  orientation="vertical";
+  id="winlay";
+  {
+    FrameLayout;
+    layout_width="fill";
+    layout_height="fill";
+    {
+      CardView;
+      id="win_mainview";
+      layout_width="60%w";
+      layout_height="wrap_content";
+      background="#FF0F1520"; -- Dark navy background
+      cardElevation="10dp";
+      radius="12dp";
+      strokeWidth="2dp";
+      strokeColor="#FF40C4FF"; -- Bright blue border
+      layout_gravity="center";
+      {
+        LinearLayout;
+        orientation="vertical";
+        layout_width="fill_parent";
+        layout_height="wrap_content";
+        background="transparent";
+        {
+          -- Header bar
+          LinearLayout;
+          layout_width="fill_parent";
+          layout_height="wrap_content";
+          background="#00000000"; -- Deep dark blue header
+          padding="12dp";
+          {
+            LinearLayout;
+            orientation="horizontal"; -- horizontal layout
+            layout_width="fill_parent";
+            layout_height="wrap_content";
+            id="win_move";
+            {
+              -- Title centered in header
+              TextView;
+              textColor="#FFFFFFFF"; -- white text
+              text="INJECTOR MENU"; -- Updated Title
+              id="t1";
+              textStyle="bold";
+              textSize="22sp";
+              layout_width="fill_parent";
+              layout_height="wrap_content";
+              gravity="center";
+            };
+          };
+        };
+
+        -- Separator line
+        {
+          LinearLayout;
+          layout_width="fill_parent";
+          layout_height="0.8dp";
+          background="#FF40C4FF"; -- Vibrant blue separator line
+        };
+
+        -- Main content - list of features
+        {
+          ScrollView;
+          padding="8dp";
+          layout_width="fill";
+          layout_height="0"; -- Changed from 250dp to 0 with weight
+          layout_weight="1"; -- Add weight to allow proper scrolling
+          layout_gravity="center_horizontal";
+          id="content_scroll";
+          {
+            LinearLayout;
+            layout_height="wrap_content";
+            layout_width="fill_parent";
+            orientation="vertical";
+            background="transparent";
+            padding="6dp";
+            id="content_container";
+
+            -- Feature 1 with Toggle
+            {
+              LinearLayout;
+              layout_width="fill_parent";
+              layout_height="wrap_content";
+              layout_marginBottom="6dp"; -- Spacing between items
+              background="#1A40C4FF"; -- Light blue card background
+              padding="6dp";
+              strokeWidth="1.5dp";
+              strokeColor="#3F40C4FF"; -- Slightly darker blue
+              radius="6dp";
+              {
+                TextView;
+                text="No CoolDown"; -- Hack Name
+                textColor="#FFFFFFFF"; -- White
+                textSize="15sp";
+                layout_gravity="center_vertical";
+                layout_width="0";
+                layout_weight="1"; -- Take all available space
+              };
+              {
+                Switch; -- Toggle for hacks
+                id="Toggle1"; -- Feature toggle ID
+                layout_gravity="center_vertical";
+                layout_width="wrap_content";
+                layout_height="wrap_content";
+                textStyle="bold";
+                thumbTint="#FFFFFFFF"; -- Thumb color
+                trackTint="#40C4FF"; -- Track color
+              };
+            };
+
+            -- Feature 2 with Toggle
+            {
+              LinearLayout;
+              layout_width="fill_parent";
+              layout_height="wrap_content";
+              layout_marginBottom="6dp";
+              background="#1A40C4FF"; -- Light blue card background
+              padding="6dp";
+              strokeWidth="1.5dp";
+              strokeColor="#3F40C4FF";
+              radius="6dp";
+              {
+                TextView;
+                text="Diamonds Hack"; -- Hack Name
+                textColor="#FFFFFFFF"; -- White
+                textSize="15sp";
+                layout_gravity="center_vertical";
+                layout_width="0";
+                layout_weight="1";
+              };
+              {
+                Switch;
+                id="Toggle2"; -- Feature toggle ID
+                layout_gravity="center_vertical";
+                layout_width="wrap_content";
+                layout_height="wrap_content";
+                textStyle="bold";
+                thumbTint="#FFFFFFFF";
+                trackTint="#40C4FF";
+              };
+            };
+
+            -- Add more toggles as needed
+          };
+        };
+      };
+
+      -- Resize handle (kept)
+      {
+        ImageView;
+        id="resize_handle";
+        layout_width="40dp";
+        layout_height="40dp";
+        src="res/resize.png";
+        layout_gravity="bottom|right";
+        layout_margin="5dp";
+        alpha="0.7";
+      };
+    };
+  };
+};

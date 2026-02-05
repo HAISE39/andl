@@ -1,0 +1,16 @@
+{
+  LinearLayout;
+  layout_width="40dp"; ---40
+  layout_height="40dp"; ---40
+  id="minlay";
+  {
+    ImageView;
+    layout_width="60dp"; ----45
+    src="icon.png";
+    id="Win_minWindow";
+    layout_height="60dp"; ----45
+    gravity="center";
+    padding="4dp"; -----4dp
+  };
+};
+
